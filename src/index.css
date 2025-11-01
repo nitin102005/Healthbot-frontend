@@ -1,0 +1,115 @@
+@import "tailwindcss";
+.texts {
+  background: linear-gradient(90deg, #4b90ff, #ff5548);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.scrollbar::-webkit-scrollbar{
+  display:none;
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-in { animation: fadeUp 600ms ease-out both; }
+.fade-in-1 { animation: fadeUp 700ms ease-out both 70ms; }
+.fade-in-2 { animation: fadeUp 800ms ease-out both 120ms; }
+.fade-in-3 { animation: fadeUp 900ms ease-out both 180ms; }
+
+/* Accessibility: disable animations for reduced motion users */
+@media (prefers-reduced-motion: reduce) {
+  .fade-in, .fade-in-1, .fade-in-2, .fade-in-3 { animation: none !important; }
+}
+
+.loader hr {
+  border-radius: 5px;
+  opacity:80%;
+  border: none;
+  height: 20px;
+  background: linear-gradient(
+    to right,
+    #0f172a,   /* Deep Blackish Navy */
+    #a8a29e,   /* Warm Off-White */
+    #34d399,   /* Emerald/Aurora Green */
+    #0f172a 
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2.5s infinite;
+}
+
+
+
+/* Modern iPhones and similar widths */
+@media only screen and (min-width: 390px) and (max-width: 430px) {
+
+  
+  .largep{
+    
+    margin-left:16px;
+  }
+}
+@media only screen and (max-width: 374px){
+  .adv{
+    width:95vw;
+    column-gap:8px;
+    
+  }
+  .specialadv{
+    margin-left:-20px
+  }
+}
+/* Special media query for iPhone 12 Pro (390px x 844px) */
+@media only screen and (max-width: 385px)  {
+  .logo{
+    top:-10px;
+    left:82px;
+    height : 99px;
+    position:relative;
+  }
+  .botcontent{
+    
+    left:10px;
+    margin-left: -8px;
+  }
+
+  
+  /* .chatpart{
+    background-color:black;
+    margin-left: 18px;
+
+  } */
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+.blinking-cursor {
+  display: inline-block;
+  width: 0.6ch;
+  animation: blink 1s steps(2, start) infinite;
+  opacity: 1;
+}
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* @media (max-width : 576px) {
+  .body {
+    height:100vh;
+  }
+} */
+/* @media only screen
+and (width : 390px)
+and (height :844px) {
+  body {
+    height:20vh;
+    
+    
+  }
+} */
